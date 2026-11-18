@@ -1,0 +1,35 @@
+About-Ace.md
+  s_b1b109924efa0a::t_d4a86ec9a97c83 1-25
+FAQ.md
+  s_b1b109924efa0a::t_20e3cce00d002f 1-41
+Feedback-and-Support.md
+  s_b1b109924efa0a::t_210c3176bafb3d 1-29
+Getting-Started.md
+  s_b1b109924efa0a::t_5cbffd5c0b0d7f 1-23
+Issue-Labels.md
+  s_b1b109924efa0a::t_e158293bf7242b 1-66
+Release-Notes.md
+  s_b1b109924efa0a::t_b661d74ac64b4c 1-17
+Roadmap.md
+  s_b1b109924efa0a::t_8f5479b261f0fb 1-40
+_Footer.md
+  s_b1b109924efa0a::t_cb19002b71a458 1-3
+_Sidebar.md
+  s_b1b109924efa0a::t_ee7ac364e79dbb 1-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6cec54929f12659d40314e20e652f3d5d88a20ae",
+  "prompts": {},
+  "sessions": {
+    "s_b1b109924efa0a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ef87-72a9-7d90-970c-4943b3d098af",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "rishabhrathod01 <rathod.rishabh@prophecy.io>"
+    }
+  }
+}
